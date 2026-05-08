@@ -1,6 +1,6 @@
 # Taller Unit Testing - Respuestas
 
-# Parte 2 - Analisis critico de las pruebas
+## Parte 2 - Analisis critico de las pruebas
 
 **¿Las pruebas actuales garantizan que el codigo es correcto?**
 
@@ -13,8 +13,6 @@ Varios. Primero, nunca se verifica el valor exacto del promedio. Tampoco se prue
 **¿Que tipo de errores podrian pasar desapercibidos?**
 
 Si alguien cambia la funcion para que siempre retorne un numero fijo como 3.14, los tests no lo detectarian. Tambien si la formula del promedio estuviera mal escrita, tampoco lo detectarian porque nunca comparan con el resultado correcto.
-
----
 
 ## Parte 3 - El lado oscuro de las pruebas
 
@@ -30,8 +28,6 @@ Porque el primer test solo verificaba que el resultado fuera un float, y 3.14 si
 
 Que no verifican el valor correcto. Son tests muy superficiales que dan una falsa sensacion de seguridad. Uno podria pensar que todo esta bien porque los tests pasan, pero en realidad el codigo no sirve para nada.
 
----
-
 ## Parte 4 - Mejora de pruebas
 
 Se modifico el archivo test_estadistica.py para que los tests verifiquen el valor exacto del promedio y no solo el tipo. Se agregaron casos para:
@@ -44,8 +40,6 @@ Se modifico el archivo test_estadistica.py para que los tests verifiquen el valo
 - Un test especifico que detecta si alguien daña la funcion para retornar siempre el mismo valor
 
 Con estos tests mejorados, si alguien modifica la funcion para retornar 3.14, minimo tres tests fallarian de inmediato.
-
----
 
 ## Parte 5 - Pruebas con mocks
 
@@ -61,8 +55,6 @@ Se crearon tres tests:
 
 Lo importante es que ninguno de estos tests hace llamadas reales a internet. Todo es simulado.
 
----
-
 ## Parte 6 - Reflexion sobre cobertura
 
 **¿Que diferencia hay entre cobertura y calidad de pruebas?**
@@ -72,8 +64,6 @@ La cobertura mide cuantas lineas del codigo se ejecutaron durante los tests. La 
 **¿Por que 100% coverage no garantiza correccion?**
 
 Porque ejecutar una linea no es lo mismo que verificarla. Si un test llama a la funcion pero no hace ninguna asercion sobre el resultado, esa linea cuenta como cubierta pero nadie esta revisando si el resultado es correcto. La cobertura es util para saber que partes del codigo nunca se prueban, pero no dice nada sobre si lo que se prueba esta bien.
-
----
 
 ## Parte 7 - Reflexion final
 
