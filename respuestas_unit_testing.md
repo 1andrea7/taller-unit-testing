@@ -1,6 +1,6 @@
 # Taller Unit Testing - Respuestas
 
-## Parte 2 - Analisis critico de las pruebas
+# Parte 2 - Analisis critico de las pruebas
 
 **¿Las pruebas actuales garantizan que el codigo es correcto?**
 
